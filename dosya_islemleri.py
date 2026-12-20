@@ -30,7 +30,7 @@ def rehberi_kaydet(rehber):
         with open(DOSYA_ADI, "w", encoding="utf-8") as dosya:
             for kisi in rehber:
                 #kişiyi bir satıra, aralarına ";" koyarak yazarız
-                dosya.write(f"{kisi['isim']};{kisi['numara']};{kisi['grup']}")
+                dosya.write(f"{kisi['isim']};{kisi['numara']};{kisi['grup']}\n")  # \n = her kişi yeni satıra
     except PermissionError:
         # Dosya başka programda açıksa ya da izin yoksa buraya düşer
         print(" Hata: rehber.txt'ye yazılamadı. Dosya açıksa kapatın.")

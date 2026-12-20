@@ -6,9 +6,12 @@ def kisi_ekle(rehber):
     # İsim doğru girilene kadar sor
     while True:
         isim = input("İsim: ").strip()
+        # Kelimeler arasındaki fazla boşlukları teke indir ("Ali   Can" -> "Ali Can")
+        isim = " ".join(isim.split())
         hatali = False
         for karakter in isim:
-            if karakter not in HARFLER:
+            # Çift isimler için harflerin yanında boşluğa da izin veriyoruz
+            if karakter not in HARFLER and karakter != " ":
                 hatali = True
 
         if isim == "":
