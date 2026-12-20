@@ -31,11 +31,11 @@ def menu():
             break  # Döngüyü bitirir, program sona erer
         else:
             if secim == "":
-                print("✘ Boş giremezsiniz.")
+                print(" Boş giremezsiniz.")
             elif not secim.isdigit():
-                print("✘ Lütfen rakam giriniz.")
+                print("Lütfen rakam giriniz.")
             else:
-                print("✘ 0 ile 4 arasında girin.")
+                print("0 ile 4 arasında girin.")
 
 
 menu()
