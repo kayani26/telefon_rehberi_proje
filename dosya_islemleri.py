@@ -20,7 +20,7 @@ def rehberi_yukle():
         print("Rehber dosyası bulunamadı, yeni oluşturulacak.")
     except PermissionError:
         # Dosyayı okuma izni yoksa program çökmesin
-        print("✘ Hata: rehber.txt okunamadı, dosya izni yok.")
+        print(" Hata: rehber.txt okunamadı, dosya izni yok.")
     return rehber  # Doldurulan listeyi çağıran yere ver
 
 
@@ -33,4 +33,4 @@ def rehberi_kaydet(rehber):
                 dosya.write(f"{kisi['isim']};{kisi['numara']};{kisi['grup']}")
     except PermissionError:
         # Dosya başka programda açıksa ya da izin yoksa buraya düşer
-        print("✘ Hata: rehber.txt'ye yazılamadı. Dosya açıksa kapatın.")
+        print(" Hata: rehber.txt'ye yazılamadı. Dosya açıksa kapatın.")
