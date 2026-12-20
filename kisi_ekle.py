@@ -28,9 +28,9 @@ def kisi_ekle(rehber):
     while True:
         numara = input("Numara: ").strip()
         if not numara.isdigit():
-            print("✘ Lütfen sadece rakam giriniz.")
+            print(" Lütfen sadece rakam giriniz.")
         elif len(numara) != 11:
-            print("✘ Numara 11 haneli olmalı.")
+            print(" Numara 11 haneli olmalı.")
         else:
             break
 
