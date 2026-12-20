@@ -6,4 +6,4 @@ def kisi_ara(rehber):
             print(f"{kisi['isim']} - {kisi['numara']} ({kisi['grup']})")
             return  # Bulununca aramayı bitir
     # Döngü bitti ve return'e hiç girilmediyse kişi yoktur.
-    print(f'✘ "{aranan}" rehberde bulunamadı.')
+    print(f'"{aranan}" rehberde bulunamadı.')
