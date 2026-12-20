@@ -39,7 +39,7 @@ def kisi_ekle(rehber):
         grup = input("Grup (aile/okul/iş): ").strip().lower()
         if grup in ("aile", "okul", "iş"):
             break
-        print("✘ Grup aile, okul veya iş olmalı.")
+        print(" Grup aile, okul veya iş olmalı.")
 
     # Tüm kontroller geçtiyse kişiyi sözlük olarak listeye ekle
     rehber.append({"isim": isim, "numara": numara, "grup": grup})
