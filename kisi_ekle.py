@@ -1,5 +1,5 @@
 # İsimde kabul edilen harfler (Türkçe harfler dahil)
-HARFLER = "abcçdefgğhıijklmnoöprsştuüvyzwqxABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZWQX"
+HARFLER = "abcçdefgğhıijklmnoöprsştuüvyzwqxABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZWQX "
 
 
 def kisi_ekle(rehber):
